@@ -1,0 +1,17 @@
+{
+  "name": "llm-tool-calling-agent-design",
+  "displayName": "Designing Deterministic Tool Calling Loops and Error Recovery (Thiết kế vòng lặp gọi Tool tất định và phục hồi lỗi cho Agent)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-tool-calling-agent-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Deterministic Tool Calling Loops and Error Recovery | Thiết kế vòng lặp gọi Tool tất định và phục hồi lỗi cho Agent - Xây dựng agent gọi công cụ đáng tin cậy với schema tool",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-tool-calling-agent-design (Thiết kế vòng lặp gọi Tool tất định và phục hồi lỗi cho Agent) to my current task",
+    "Validate inputs and checklist for llm-tool-calling-agent-design"
+  ]
+}
